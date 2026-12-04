@@ -1,0 +1,13 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+target
+test
+pr0quant-out
+out
+*.md
+!README.md
+bin
+docs
+.github
+build
+dist
+packaging
